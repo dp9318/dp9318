@@ -15,10 +15,6 @@
   </p>
 </div>
 
-<div align="center">
-  <img src="assets/Banner_2026.png" alt="Dipankar Kumar — Software Development and AI Integration" width="100%" />
-</div>
-
 ## About Me
 
 I'm pursuing my **MCA at MANIT Bhopal (2025–2028)**, focused on software engineering and AI-integrated systems. I enjoy building end-to-end solutions across application logic, APIs, data storage, and hardware integration.
@@ -114,14 +110,6 @@ Currently, I'm strengthening my software engineering foundations and learning **
   <a href="https://github.com/dp9318">
     <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=dp9318&theme=tokyonight&cache=2" alt="GitHub contribution activity for Dipankar" width="100%" />
   </a>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dp9318/dp9318/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dp9318/dp9318/output/github-snake.svg" />
-    <img src="https://raw.githubusercontent.com/dp9318/dp9318/output/github-snake.svg" alt="GitHub contribution graph animation" width="100%" />
-  </picture>
 </div>
 
 ## Connect
